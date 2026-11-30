@@ -104,6 +104,7 @@ Do not commit local credentials, `.env` files, virtual environments, database vo
 
 ## Phase 1 Demo Video
 Watch demo video here: https://drive.google.com/file/d/1aR0lKV8DZd_jKNVB5uKWGAPrdUA6va7u/view?usp=drive_link
+Demo video of dashboard: https://drive.google.com/file/d/1kNsQQzdJDfGWx3xv_vxLogqSf64r48V5/view?usp=sharing
 
 ### Project Notes
 - Database name: `pharma_dwh`
